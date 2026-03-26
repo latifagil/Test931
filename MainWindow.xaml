@@ -1,0 +1,27 @@
+﻿<Window x:Class="Test931.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Test931"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="800" Width="1000">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Rectangle Fill="Chocolate"/>
+        <Image Source="/Assets/logo.png" 
+               HorizontalAlignment="Left" 
+               Margin="5,0,0,0"/>
+        <TextBlock x:Name="MainTittle" 
+                   HorizontalAlignment="Center"
+                   FontSize="50" FontWeight="Bold"
+                   Foreground="White">
+            Название компании
+        </TextBlock>
+
+        <Frame Grid.Row="1" x:Name="MainFrame" NavigationUIVisibility="Hidden"></Frame>
+    </Grid>
+</Window>
